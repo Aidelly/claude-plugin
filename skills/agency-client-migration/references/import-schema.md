@@ -1,6 +1,6 @@
 # Generic client-import schema
 
-This is the schema `scripts/validate-import.ts` and step 1 of the skill expect.
+This is the schema step 1 of the skill expects.
 No incumbent white-label tool ships this exact shape — it's a normalized format
 the skill defines so it can accept a CSV or JSON export from any of them (or a
 hand-built spreadsheet) after a light relabeling pass. `references/tool-mappings.md`
@@ -64,7 +64,7 @@ Blue Coast Realty,hello@bluecoastrealty.com,,https://bluecoastrealty.com,Real es
 ]
 ```
 
-## Validation rules (enforced by `scripts/validate-import.ts`)
+## Validation rules (checked in step 1)
 
 - `client_name` and `contact_email` are required; a missing value fails the row.
 - `contact_email` must match a basic email shape (`x@y.z`); malformed emails fail

@@ -1,6 +1,0 @@
-client_name,contact_email,brand_name,website,industry,timezone,primary_color,secondary_color,brand_voice,staff_emails,social_handles,notes
-,owner@missingname.com,No Name Co,https://missingname.com,Retail,America/Chicago,#1E88E5,#FFC107,friendly,,,
-Bad Email Co,not-an-email,Bad Email Co,https://bademail.com,Retail,America/Chicago,#1E88E5,#FFC107,friendly,,,
-Weird Colors Co,hello@weirdcolors.com,Weird Colors Co,https://weirdcolors.com,Retail,America/Chicago,blue,not-a-color,ecstatic,,,
-Acme Dental,dupe1@acmedental.com,Acme Dental Group,https://acmedental.com,Dental,America/Chicago,#1E88E5,#FFC107,friendly,,,
-Acme Dental,dupe2@acmedental.com,Acme Dental Group,https://acmedental.com,Dental,Mars/Colony,#1E88E5,#FFC107,friendly,,,
