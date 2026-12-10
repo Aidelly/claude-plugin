@@ -11,6 +11,8 @@ Automate Aidelly social media management directly from Claude Code. Create, sche
 - **Analytics** – Pull engagement metrics and top-performing content
 - **Multi-Platform Support** – Instagram, Facebook, LinkedIn, Twitter/X, TikTok, YouTube, Pinterest, Bluesky, Threads, Mastodon, Google Business
 - **Media Upload** – Fetch and upload images/videos directly
+- **Agency Client Migration** – Port a client roster from another white-label
+  tool into Aidelly in one guided pass (see [Skill Documentation](#skill-documentation))
 
 ## Installation
 
@@ -90,7 +92,14 @@ Get the top 10 posts from the last 30 days and their engagement metrics.
 
 ## Skill Documentation
 
-Full endpoint reference and examples: [skills/aidelly-social/SKILL.md](./skills/aidelly-social/SKILL.md)
+- **Social autopilot** — create/schedule/approve posts, pull analytics:
+  [skills/aidelly-social/SKILL.md](./skills/aidelly-social/SKILL.md)
+- **Agency client migration** — port an agency's whole client roster from
+  another white-label tool (Cloud Campaign, SocialPilot, Sendible, Vista Social,
+  Metricool, or a generic CSV/JSON export) into Aidelly in one guided pass —
+  workspace creation, branding, invites, social re-auth connect links, and
+  queue/preset replication from a template workspace:
+  [skills/agency-client-migration/SKILL.md](./skills/agency-client-migration/SKILL.md)
 
 ## Configuration
 
