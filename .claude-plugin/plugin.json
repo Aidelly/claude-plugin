@@ -8,6 +8,6 @@
   "homepage": "https://aidelly.ai",
   "repository": "https://github.com/Aidelly/claude-plugin",
   "privacyPolicyUrl": "https://www.aidelly.ai/privacy-policy",
-  "icon": "./assets/icon.png",
-  "version": "0.3.1"
+  "icon": "./.claude-plugin/icon.png",
+  "version": "0.3.2"
 }
