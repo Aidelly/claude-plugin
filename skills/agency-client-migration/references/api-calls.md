@@ -25,7 +25,7 @@ endpoint exists for any tool used in this flow — call them one client at a tim
 
 ## Step 1 — Parse + map
 
-No API calls. Local file parsing only (`scripts/validate-import.ts`).
+No API calls. Read and validate the export file locally against `import-schema.md`.
 
 ## Step 2 — Create client workspace
 

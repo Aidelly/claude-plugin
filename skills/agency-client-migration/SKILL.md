@@ -41,9 +41,10 @@ handed a connect link — not to reconnect accounts itself.
 
 ### 1. Parse + map, with a confirmation table
 
-Run `scripts/validate-import.ts` against the file (no network calls — see
-"Validation script" below). It normalizes rows to the generic schema and prints
-one row per client with: `name`, `brand_name`, `contact_email`, `timezone`,
+Read the file yourself (no network calls) and check every row against the
+rules in `references/import-schema.md`, using `references/tool-mappings.md` to
+map tool-specific columns. Normalize rows to the generic schema and build a
+table with one row per client: `name`, `brand_name`, `contact_email`, `timezone`,
 `social_handles`, and any validation errors/warnings.
 
 Show the user this table before doing anything else. Call out:
@@ -193,16 +194,7 @@ or `failed` client with enough detail (step, error, idempotency key used) that a
 re-run of just this skill will pick up cleanly where it left off, thanks to the
 idempotency checks above.
 
-## Validation script
-
-`scripts/validate-import.ts` is a standalone, no-network CLI: it reads a CSV or
-JSON export, validates it against `references/import-schema.md`, and prints the
-mapping/confirmation table used in step 1. Run it directly, or ask the user to
-run it, before starting the live flow:
-
-```bash
-npx tsx integrations/claude-plugin/skills/agency-client-migration/scripts/validate-import.ts <path-to-export.csv|.json>
-```
+## References
 
 See `references/api-calls.md` for the exact MCP tool calls and sample payloads,
 `references/import-schema.md` for the generic schema, and
