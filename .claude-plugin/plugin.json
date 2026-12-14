@@ -1,6 +1,6 @@
 {
   "name": "aidelly",
-  "description": "Aidelly social content automation for Claude Code — create posts, schedule content, check approvals, and pull analytics.",
+  "description": "Aidelly social media management for Claude Code: draft, publish and schedule posts, reply to inbox messages, manage workspaces and members, and pull analytics. Some tools publish, send, delete or change access; see the README.",
   "author": {
     "name": "Aidelly",
     "url": "https://aidelly.ai"
@@ -9,5 +9,5 @@
   "repository": "https://github.com/Aidelly/claude-plugin",
   "privacyPolicyUrl": "https://www.aidelly.ai/privacy-policy",
   "icon": "./.claude-plugin/icon.png",
-  "version": "0.3.2"
+  "version": "0.3.3"
 }

@@ -13,6 +13,18 @@ Automate Aidelly social media management directly from Claude Code. Create, sche
 - **Agency Client Migration** – Port a client roster from another white-label
   tool into Aidelly in one guided pass (see [Skill Documentation](#skill-documentation))
 
+## What the Aidelly server's tools can do
+
+The plugin connects Claude to Aidelly's hosted MCP server. Some of its tools act in the real world, as listed below. Each tool works only inside the workspaces your Aidelly account can access, and only with the role you have there.
+
+- **Publish:** post to your connected social accounts now or on a schedule, edit or reschedule posts, schedule drafts in bulk, add items to queues, and run content automations, bulk fill and repurpose jobs that create posts (`aidelly_create_post`, `aidelly_create_scheduled_post`, `aidelly_bulk_create_posts`, `aidelly_schedule_drafts`, `aidelly_update_post`, `aidelly_update_scheduled_post`, `aidelly_add_queue_items`, `aidelly_trigger_content_automation`).
+- **Send:** reply to inbox messages and comments on your social accounts, post and edit comments, set up inbox automations that reply for you, email workspace invitations, email scheduled reports, and send event notifications to a webhook URL you give (`aidelly_reply_to_inbox_item`, `aidelly_create_post_comment`, `aidelly_create_inbox_automation`, `aidelly_invite_workspace_member`, `aidelly_create_report_schedule`, `aidelly_create_webhook`).
+- **Delete:** delete or cancel posts, scheduled posts, drafts, comments, campaigns, tasks, calendar events, short links, webhooks, automations, report schedules, brain documents and whole workspaces; archive brain entries; disconnect an ecommerce store (`aidelly_cancel_post`, `aidelly_cancel_scheduled_post`, `aidelly_delete_*`, `aidelly_archive_brain_entry`, `aidelly_disconnect_ecommerce_store`).
+- **Pay:** no tool charges a card, buys anything or changes your Aidelly plan. Some tools use your plan's AI credits or quotas: AI generation, prompts, photos, repurposing, bulk fill, analytics insights, and tracking competitors or creators.
+- **Change access:** invite, update or remove workspace members and revoke invitations; create, update or revoke share links (client review links, report links, calendar share links, social connect links); create, update or delete workspaces; change approval settings and white-label settings (`aidelly_invite_workspace_member`, `aidelly_update_workspace_member`, `aidelly_remove_workspace_member`, `aidelly_revoke_workspace_invitation`, `aidelly_create_client_review_link`, `aidelly_revoke_client_review_link`, `aidelly_create_report_link`, `aidelly_revoke_report_link`, `aidelly_create_connect_link`, `aidelly_revoke_connect_link`, `aidelly_create_workspace`, `aidelly_delete_workspace`, `aidelly_update_approval_settings`, `aidelly_update_white_label_config`).
+
+All other tools read data (posts, analytics, inbox, workspaces, brand profiles) or create drafts that nothing publishes until you schedule them.
+
 ## Installation
 
 > **Sign-in is one click.** The Aidelly MCP server supports OAuth 2.1 with PKCE and dynamic client registration. Claude walks you through an Aidelly login and consent screen, so there's no key or workspace ID to copy, and the plugin never reads credentials from your machine.
@@ -151,6 +163,10 @@ The plugin connects to `https://app.aidelly.ai/api/mcp/public-api` (Aidelly's MC
 When bumping version in `.claude-plugin/plugin.json` and README:
 
 ```
+## Version 0.3.3
+
+- README states in plain words what the server's tools can publish, send, delete, spend and change access to
+
 ## Version 0.2.2
 
 - Uses the renamed tool IDs (for example `aidelly_create_content_automation`); the old IDs stay callable as hidden aliases
@@ -192,6 +208,6 @@ When bumping version in `.claude-plugin/plugin.json` and README:
 
 ---
 
-**Last updated:** 2026-10-01  
-**Plugin version:** 0.2.2  
+**Last updated:** 2026-12-14  
+**Plugin version:** 0.3.3  
 **MCP protocol version:** 2024-11-05+
